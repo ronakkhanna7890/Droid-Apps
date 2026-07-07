@@ -1,0 +1,6 @@
+{
+  "name": "Notes",
+  "description": "An offline-first, block-based elegant note-taking app inspired by Notion and Anytype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
