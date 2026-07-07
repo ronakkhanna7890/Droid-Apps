@@ -45,7 +45,7 @@ Connect your Android device or start an emulator, then click the **Run** ▶️ 
 
 | Light Mode | Dark Mode | Task History |
 | :--- | :--- | :--- |
-| <img src="link_to_light_mode_image.jpg" width="200"/> | <img src="link_to_dark_mode_image.jpg" width="200"/> | <img src="link_to_history_image.jpg" width="200"/> |
+| <img src="https://drive.google.com/file/d/100YeHPowPtkEclND9G8a1Cfi98PYkZ6S/view?usp=drive_link" width="200"/> | <img src="link_to_dark_mode_image.jpg" width="200"/> | <img src="link_to_history_image.jpg" width="200"/> |
 
 ---
 ## 🤝 Contributing
